@@ -1,0 +1,239 @@
+.main-content {
+  position: relative;
+}
+
+/* FAB */
+.fab {
+  position: fixed;
+  bottom: 90px;
+  left: 20px;
+  width: 56px;
+  height: 56px;
+  background: var(--accent);
+  color: white;
+  border-radius: 50%;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(233, 69, 96, 0.4);
+  z-index: 50;
+  transition: all 0.2s;
+}
+
+.fab:hover {
+  transform: scale(1.1);
+  background: var(--accent-hover);
+}
+
+/* Quick Actions */
+.quick-actions {
+  position: fixed;
+  bottom: 160px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 50;
+}
+
+.quick-actions button {
+  background: var(--bg-card);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+}
+
+.quick-actions button:hover {
+  background: var(--accent);
+  transform: translateX(4px);
+}
+
+/* Premium Banner */
+.premium-banner {
+  position: fixed;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 468px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid rgba(233, 69, 96, 0.3);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 50;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.premium-banner:hover {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.banner-icon {
+  font-size: 24px;
+}
+
+.banner-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-text strong {
+  font-size: 14px;
+}
+
+.banner-text span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.banner-cta {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 500px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--accent-secondary);
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+  z-index: 100;
+}
+
+.nav-item {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.nav-item:hover {
+  background: var(--accent-secondary);
+}
+
+.nav-item.active {
+  color: var(--accent);
+}
+
+.nav-item.active .nav-icon {
+  transform: scale(1.2);
+}
+
+.nav-icon {
+  font-size: 22px;
+  transition: transform 0.2s;
+}
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* Settings Page */
+.settings-page {
+  padding: 80px 16px 20px;
+}
+
+.settings-page h2 {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.settings-section {
+  margin-bottom: 24px;
+}
+
+.settings-section h3 {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.setting-item {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.setting-item:hover {
+  background: var(--accent-secondary);
+}
+
+.setting-icon {
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-info h4 {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.setting-info p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.setting-arrow {
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 380px) {
+  .nav-label {
+    display: none;
+  }
+  
+  .nav-item {
+    padding: 10px;
+  }
+}

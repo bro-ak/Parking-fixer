@@ -1,0 +1,126 @@
+.settings-page {
+  padding: 80px 16px 100px;
+}
+
+.settings-page h2 {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.settings-section {
+  margin-bottom: 28px;
+}
+
+.settings-section h3 {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  padding-left: 4px;
+}
+
+.setting-item {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  text-align: left;
+  color: var(--text-primary);
+  transition: all 0.2s;
+}
+
+.setting-item:hover {
+  background: var(--accent-secondary);
+  transform: translateX(4px);
+}
+
+.setting-icon {
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-info h4 {
+  font-size: 15px;
+  margin-bottom: 3px;
+  font-weight: 500;
+}
+
+.setting-info p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.setting-arrow {
+  color: var(--text-secondary);
+  font-size: 18px;
+}
+
+/* Toggle Switch */
+.toggle {
+  width: 48px;
+  height: 28px;
+  background: var(--bg-secondary);
+  border-radius: 14px;
+  padding: 3px;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.toggle.on {
+  background: var(--accent);
+}
+
+.toggle-handle {
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 50%;
+  transition: all 0.3s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.toggle.on .toggle-handle {
+  transform: translateX(20px);
+}
+
+/* Danger items */
+.setting-item.danger .setting-icon {
+  background: rgba(255, 71, 87, 0.15);
+}
+
+.setting-item.danger:hover {
+  background: rgba(255, 71, 87, 0.15);
+}
+
+.setting-item.danger:hover .setting-icon {
+  background: rgba(255, 71, 87, 0.25);
+}
+
+.setting-item.danger h4 {
+  color: var(--error);
+}
+
+.setting-item.danger:hover h4 {
+  color: white;
+}
+
+.setting-item.danger:hover {
+  border: 1px solid var(--error);
+}
